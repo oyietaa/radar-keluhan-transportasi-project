@@ -1,12 +1,30 @@
 import json
 from datetime import datetime
 from pathlib import Path
-from bot.engine import ChatbotEngine
+from bot.engine import ChatbotEngine, preprocess
 from config import RETENSI_BULAN, RETENSI_MAKS
 
 BASE = Path(__file__).resolve().parent.parent
 TEMA = json.loads((Path(__file__).parent / "tema_bot.json").read_text(encoding="utf-8"))
-ENGINE = ChatbotEngine(TEMA)
+INTENT_NETRAL = {"salam", "perpisahan", "terima_kasih", "identitas"}
+KATA_INTI = {
+    "ulasan", "keluhan", "dikomplain", "sentimen", "tema", "rating", "bintang", "skor",
+    "data", "dataset", "aplikasi", "regresi", "mae", "r2", "model", "cluster", "clustering",
+    "pipeline", "persen", "positif", "negatif", "netral", "puas", "kecewa", "dashboard",
+    "telegram", "analisis", "pembaruan", "diperbarui", "scraper", "scraping", "akurat",
+    "kelemahan", "batasan", "keterbatasan", "retensi",
+}
+
+class MesinTerjaga(ChatbotEngine):
+    """Menolak pertanyaan yang tidak memuat kata kunci topik, seberapa pun tinggi skornya."""
+    def classify(self, pesan):
+        tag, skor = super().classify(pesan)
+        if tag is not None and tag not in INTENT_NETRAL \
+                and not (set(preprocess(pesan)) & KATA_INTI):
+            return None, skor
+        return tag, skor
+
+ENGINE = MesinTerjaga(TEMA)
 BULAN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"]
 
 def _baca(*bagian):

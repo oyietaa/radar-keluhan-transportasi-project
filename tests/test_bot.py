@@ -17,3 +17,7 @@ def test_format_angka_indonesia():
 def test_intent_baru_dikenali():
     assert ENGINE.classify("daftar tema")[0] == "daftar_tema"
     assert ENGINE.classify("kebijakan retensi data")[0] == "masa_simpan"
+
+def test_kata_umum_tanpa_topik_ditolak():
+    assert ENGINE.classify("apa makanan yang paling banyak muncul")[0] is None
+    assert ENGINE.classify("keluhan apa yang paling banyak")[0] == "tema"

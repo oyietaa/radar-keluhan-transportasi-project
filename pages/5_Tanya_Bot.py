@@ -214,8 +214,14 @@ def panel_kanan():
                   f"<b>{t.angka(c['score'], 2)}</b></div>")
     st.markdown(baris, unsafe_allow_html=True)
     st.caption(f"Garis hitam adalah ambang {t.angka(z['ambang'], 2)}. Skor di bawah garis ditolak.")
-    st.markdown("Hasil: " + ("ditolak, bot memberi jawaban fallback." if z["intent"] is None
-                             else f"intent **{z['intent']}** dipilih."))
+    if z["intent"] is not None:
+        hasil = f"intent **{z['intent']}** dipilih."
+    elif z["kandidat"] and z["kandidat"][0]["score"] >= z["ambang"]:
+        hasil = ("ditolak. Skornya cukup tinggi, tetapi pertanyaan tidak memuat kata kunci "
+                 "seputar ulasan, jadi dianggap di luar topik.")
+    else:
+        hasil = "ditolak, skor di bawah ambang."
+    st.markdown("Hasil: " + hasil)
 
 kepala_kiri, kepala_kanan = st.columns([4, 1], vertical_alignment="center")
 with kepala_kiri:
