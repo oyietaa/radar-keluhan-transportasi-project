@@ -1,0 +1,26 @@
+﻿toleransi 99 = tanpa pemeriksaan kata asing; 0 = ketat
+
+evaluasi_bot.csv: 56 dalam topik, 11 luar topik
+  toleransi 99: dalam topik benar 56/56 | luar topik ditolak 11/11
+  toleransi  1: dalam topik benar 56/56 | luar topik ditolak 11/11
+  toleransi  0: dalam topik benar 56/56 | luar topik ditolak 11/11
+
+evaluasi_bot_b.csv: 24 dalam topik, 4 luar topik
+  toleransi 99: dalam topik benar 23/24 | luar topik ditolak 4/4
+  toleransi  1: dalam topik benar 23/24 | luar topik ditolak 4/4
+  toleransi  0: dalam topik benar 23/24 | luar topik ditolak 4/4
+
+evaluasi_bot_c.csv: 36 dalam topik, 5 luar topik
+  toleransi 99: dalam topik benar 29/36 | luar topik ditolak 5/5
+  toleransi  1: dalam topik benar 29/36 | luar topik ditolak 5/5
+  toleransi  0: dalam topik benar 29/36 | luar topik ditolak 5/5
+
+evaluasi_bot_d.csv: 15 dalam topik, 22 luar topik
+  toleransi 99: dalam topik benar 10/15 | luar topik ditolak 19/22
+  toleransi  1: dalam topik benar 10/15 | luar topik ditolak 21/22
+  toleransi  0: dalam topik benar 10/15 | luar topik ditolak 22/22
+
+evaluasi_bot_e.csv: 15 dalam topik, 20 luar topik
+  toleransi 99: dalam topik benar 11/15 | luar topik ditolak 15/20
+  toleransi  1: dalam topik benar 11/15 | luar topik ditolak 20/20
+  toleransi  0: dalam topik benar 11/15 | luar topik ditolak 20/20

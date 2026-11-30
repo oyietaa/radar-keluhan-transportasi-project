@@ -1,0 +1,38 @@
+kalimat,intent
+persentase ulasan yang negatif berapa,sentimen
+keluhan paling dominan soal apa,tema
+rating rata-rata aplikasi berapa,rating
+berapa jumlah data yang dipakai,jumlah_data
+kapan pembaruan data terakhir dijalankan,status_pipeline
+apa arti r2,arti_r2
+jelaskan istilah mae,arti_mae
+apa saja keterbatasan analisis ini,keterbatasan
+data diambil dari platform apa,sumber_data
+bagaimana alur pembaruan otomatis,cara_pipeline
+seberapa sering pipeline dijalankan,jadwal_pipeline
+ulasan disimpan berapa bulan,masa_simpan
+tema keluhan apa saja yang ada,daftar_tema
+apakah hasil regresi bisa dipercaya,hasil_regresi
+sebagian besar ulasan bernada apa,sentimen
+apa makanan yang paling banyak muncul,fallback
+apa makanan yang paling banyak muncul di ulasan,fallback
+berapa persen baterai hp saya tersisa,fallback
+apa model laptop terbaik tahun ini,fallback
+tema film apa yang sedang populer,fallback
+berapa rating restoran terdekat,fallback
+siapa presiden pertama indonesia,fallback
+bagaimana cara membuat nasi goreng,fallback
+kapan jadwal kereta ke bandung berangkat,fallback
+berapa harga tiket kereta ke surabaya,fallback
+cuaca besok di yogyakarta bagaimana,fallback
+rekomendasi hotel murah di malang,fallback
+data apa saja yang dibutuhkan untuk membuat paspor,fallback
+berapa kurs dolar terhadap rupiah,fallback
+siapa pemenang piala dunia 2022,fallback
+ceritakan lelucon tentang kucing,fallback
+apa ibu kota australia,fallback
+bagaimana cara bayar listrik online,fallback
+berapa persen peluang hujan hari ini,fallback
+tolong terjemahkan kalimat ini ke bahasa inggris,fallback
+aplikasi apa yang paling bagus untuk edit foto,fallback
+analisis saham apa yang bagus bulan ini,fallback

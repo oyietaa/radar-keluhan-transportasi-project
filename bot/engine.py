@@ -15,6 +15,7 @@ NORMALISASI = {
     "kekurangan": "kelemahan", "dipercaya": "akurat",
     "kategori": "tema", "topik": "tema", "kelompok": "tema",
     "skrip": "pipeline", "script": "pipeline",
+    "jelasin": "jelaskan", "nya": "",
 }
 STOPWORDS = {"yang", "di", "ke", "dari", "dan", "atau", "itu", "ini", "untuk",
              "dengan", "adalah", "apa", "saya", "mau", "ingin", "tolong",

@@ -85,7 +85,8 @@ def kirim(teks):
     s.rb_riwayat.append({"peran": "user", "teks": teks})
     s.rb_riwayat.append({"peran": "bot", "teks": h["reply"], "tag": h["intent"], "baru": True})
     s.rb_terakhir = {"pesan": teks, "kandidat": ENGINE.explain(teks),
-                     "ambang": ENGINE.threshold, "intent": h["intent"]}
+                    "ambang": ENGINE.threshold, "intent": h["intent"],
+                    "alasan": h.get("alasan", ""), "asing": h.get("asing", [])}
 
 def mulai_baru():
     s.rb_riwayat = []
@@ -216,9 +217,11 @@ def panel_kanan():
     st.caption(f"Garis hitam adalah ambang {t.angka(z['ambang'], 2)}. Skor di bawah garis ditolak.")
     if z["intent"] is not None:
         hasil = f"intent **{z['intent']}** dipilih."
-    elif z["kandidat"] and z["kandidat"][0]["score"] >= z["ambang"]:
-        hasil = ("ditolak. Skornya cukup tinggi, tetapi pertanyaan tidak memuat kata kunci "
-                 "seputar ulasan, jadi dianggap di luar topik.")
+    elif z.get("asing"):
+        hasil = ("ditolak. Kata " + ", ".join(f"“{k}”" for k in z["asing"][:3]) +
+                 " tidak dikenal bot, jadi pertanyaan dianggap di luar topik.")
+    elif z.get("alasan") == "topik":
+        hasil = "ditolak. Pertanyaan tidak memuat kata kunci seputar ulasan."
     else:
         hasil = "ditolak, skor di bawah ambang."
     st.markdown("Hasil: " + hasil)

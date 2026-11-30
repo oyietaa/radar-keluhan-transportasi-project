@@ -1,0 +1,36 @@
+kalimat,intent
+ada berapa persen ulasan yang bernilai positif,sentimen
+gambaran umum sentimen pengguna seperti apa,sentimen
+keluhan yang terbanyak disampaikan pengguna apa,tema
+tema ulasan yang terbesar itu apa,tema
+bintang rata-rata dari semua ulasan berapa,rating
+ulasan yang sudah dianalisis totalnya berapa,jumlah_data
+pipeline terakhir kali jalan kapan,status_pipeline
+apa yang dimaksud dengan mae,arti_mae
+apa yang dimaksud dengan r2,arti_r2
+hal apa saja yang membatasi analisis ini,keterbatasan
+dari mana ulasan ini dikumpulkan,sumber_data
+jelaskan langkah kerja pembaruan otomatis,cara_pipeline
+berapa hari sekali data diperbarui,jadwal_pipeline
+ulasan lama dihapus setelah berapa lama,masa_simpan
+apakah model regresi ini layak dipakai,hasil_regresi
+rating hotel terbaik di bandung,fallback
+ulasan film terbaru minggu ini,fallback
+tema pesta ulang tahun anak,fallback
+berapa persen diskon baju hari ini,fallback
+data pribadi apa saja yang dibutuhkan untuk membuat ktp,fallback
+model mobil listrik terbaru apa,fallback
+aplikasi ojek online yang paling murah,fallback
+jumlah penduduk indonesia berapa,fallback
+apa keluhan umum pengguna iphone,fallback
+kapan tahun baru imlek,fallback
+bagaimana cara kerja mesin cuci,fallback
+sentimen pasar saham minggu ini,fallback
+berapa harga emas hari ini,fallback
+siapa pemain sepak bola terbaik dunia,fallback
+resep sambal terasi yang enak,fallback
+tolong tuliskan puisi tentang hujan,fallback
+apa itu fotosintesis,fallback
+pipeline minyak mentah dibangun di mana,fallback
+berapa jumlah ulasan film avengers,fallback
+kapan pembaruan windows berikutnya,fallback

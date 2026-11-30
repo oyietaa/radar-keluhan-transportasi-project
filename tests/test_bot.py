@@ -21,3 +21,14 @@ def test_intent_baru_dikenali():
 def test_kata_umum_tanpa_topik_ditolak():
     assert ENGINE.classify("apa makanan yang paling banyak muncul")[0] is None
     assert ENGINE.classify("keluhan apa yang paling banyak")[0] == "tema"
+
+from bot import jawab as J
+
+def test_pertanyaan_campuran_di_luar_topik_ditolak():
+    for q in ["apa makanan yang paling banyak muncul di ulasan",
+              "berapa persen baterai hp saya", "apa model laptop terbaik"]:
+        assert J.ENGINE.classify(q)[0] is None
+
+def test_kata_asing_disebut_dalam_jawaban():
+    h = J.jawab("apa makanan yang paling banyak muncul di ulasan")
+    assert h["intent"] is None and "makanan" in h["reply"]
