@@ -1,19 +1,19 @@
 {
-  "diperbarui": "2026-12-01T22:35",
-  "total_ulasan": 3251,
-  "ulasan_baru": 2,
+  "diperbarui": "2026-12-04T20:20",
+  "total_ulasan": 3366,
+  "ulasan_baru": 115,
   "persen_sentimen": {
-    "positif": 52.2,
+    "positif": 51.7,
     "netral": 8.0,
-    "negatif": 39.8
+    "negatif": 40.3
   },
-  "rata_rata_rating": 3.39,
+  "rata_rata_rating": 3.38,
   "tema_terbanyak": "Aplikasi error, lambat, dan bug",
   "jumlah_per_tema": {
-    "Aplikasi error, lambat, dan bug": 981,
-    "Gagal masuk dan transaksi bermasalah": 498,
-    "Apresiasi layanan KAI": 356,
-    "Kemudahan memesan tiket": 106
+    "Aplikasi error, lambat, dan bug": 1026,
+    "Gagal masuk dan transaksi bermasalah": 526,
+    "Apresiasi layanan KAI": 364,
+    "Kemudahan memesan tiket": 110
   },
-  "ulasan_singkat": 1310
+  "ulasan_singkat": 1340
 }
